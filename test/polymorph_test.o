@@ -6,6 +6,9 @@ class Rectangle extends Shape is
     var width : 0
     var height : 0
 
+    this() is
+    end
+
     this(w: Integer, h: Integer) is
         width := w
         height := h
@@ -33,5 +36,7 @@ class Main is
 
         s := sq
         totalArea := totalArea.Plus(s.area())
+
+        Print(totalArea)
     end
 end
